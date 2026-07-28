@@ -1,5 +1,4 @@
 import { useState } from "react"
-import axios from "axios"
 import { useSelector,useDispatch } from "react-redux"
 import { fetchCategories, fetchJoke } from "./jokeSlice"
 import "./App.css"
